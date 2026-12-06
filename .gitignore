@@ -1,0 +1,23 @@
+# Datasets, checkpoints, and heavy runtime outputs
+data/raw/*
+data/processed/*
+data/external/*
+outputs/checkpoints/*
+outputs/logs/*
+outputs/history/*
+outputs/preds/*
+outputs/figures/*
+!**/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.ipynb_checkpoints/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

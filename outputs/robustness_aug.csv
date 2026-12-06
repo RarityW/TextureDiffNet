@@ -1,0 +1,7 @@
+﻿Model,Condition,Accuracy,Precision,Recall,F1,AUC
+TextureDiffNet_aug,clean,0.9778,0.9853,0.97,0.9776,0.9975
+TextureDiffNet_aug,jpeg95,0.9633,0.9782,0.9478,0.9628,0.9947
+TextureDiffNet_aug,jpeg90,0.9489,0.9687,0.9278,0.9478,0.9928
+TextureDiffNet_aug,jpeg70,0.9167,0.9433,0.8867,0.9141,0.977
+TextureDiffNet_aug,jpeg50,0.8806,0.9192,0.8344,0.8748,0.9555
+TextureDiffNet_aug,blur1.0,0.7678,0.9003,0.6022,0.7217,0.8873
